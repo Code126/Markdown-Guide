@@ -1,10 +1,3 @@
-# Guía de Markdown en Discord / Discord Markdown Guide
-
-Una guía para darle un toque más bonito a tus mensajes de Discord :)
-A markdown guide for Discord, use it to give a more beautiful touch to your messages :)
-
-- 🇪🇸 [Español](#guía-de-markdown-en-discord)
-- 🇬🇧 [English](#markdown-guide-discord)
 
 ---
 
